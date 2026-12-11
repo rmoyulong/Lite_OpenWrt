@@ -1,7 +1,5 @@
 cd openwrt
 
-git checkout ba915c2
-
 #给ax1800打补丁
 git config --global user.email "mojialin99@qq.com"
 git config --global user.name "rmoyulong"
