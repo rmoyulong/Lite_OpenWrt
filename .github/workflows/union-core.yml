@@ -424,7 +424,7 @@ jobs:
           
       - name: 整理固件
         run: |
-          cd openwrt && mkdir ./upload
+          cd openwrt && mkdir -p ./upload
           
           rm -rf $(find ./bin/targets/ -iregex ".*\(json\|manifest\|buildinfo\|sha256sums\|packages\)$")
           cp -rf $(find ./bin/targets/ -type f -iname "*.*") ./upload/
