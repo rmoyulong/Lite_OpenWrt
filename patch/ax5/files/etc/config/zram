@@ -1,0 +1,6 @@
+config zram
+    option enabled '1'
+    option algo 'zstd'        # 关键：设置压缩算法为 zstd
+    option mem_limit '50%'     # 可选：限制最大使用物理内存百分比
+    option disk_size '512M'    # 可选：设置交换空间大小，若设了 mem_limit 此项可能失效
+    option priority '100'      # 可选：swap 优先级
