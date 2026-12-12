@@ -67,7 +67,7 @@ jobs:
       #默认源码
       CORE_URL: https://github.com/VIKINGYFY/immortalwrt
       #源码版本
-      CORE_BRANCH: owrt
+      CORE_BRANCH: main
       CORE_tag_name: 紧凑版-带WIFI
       # 头部 配置文件 --- header 目录
       CORE_header: qualcommax_ipq60xx_DEVICE_redmi_ax5_wifi.config
@@ -84,7 +84,7 @@ jobs:
       ########################################################
       # 通用脚本 -- Scripts  目录 不执行: false 已经执行cd openwrt
       #自定义扩展源定义
-      CORE_DIY_P1_SH: setup.sh
+      CORE_DIY_P1_SH: setup1.sh
       ########################################################
       #固件通用设置
       CORE_DIY_P2_SH: Settings.sh
