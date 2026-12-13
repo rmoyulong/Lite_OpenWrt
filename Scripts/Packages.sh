@@ -76,6 +76,7 @@ UPDATE_PACKAGE "vnt" "lmq8267/luci-app-vnt" "main"
 UPDATE_PACKAGE "onliner" "rmoyulong/luci-app-onliner" "main"
 UPDATE_PACKAGE "istore-ui" "linkease/istore-ui" "main"
 UPDATE_PACKAGE "istore-luci" "linkease/istore" "main"
+UPDATE_PACKAGE "k3screenctrl" "MSquach/k3screenctrl" "5p" "" "luci-app-k3screenctrl k3screenctrl_build"
 
 #更新软件包版本
 UPDATE_VERSION() {
