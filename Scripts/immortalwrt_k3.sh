@@ -9,12 +9,12 @@
 
 echo '添加lwz322的K3屏幕插件'
 rm -rf package/lean/luci-app-k3screenctrl
-git clone https://github.com/yangxu52/luci-app-k3screenctrl.git package/lean/luci-app-k3screenctrl
+merge_package 6p https://github.com/MSquach/k3screenctrl  package/lean/luci-app-k3screenctrl luci-app-k3screenctrl
 echo '========= K3屏幕插件 加载完成！ ========='
 
 echo '替换lwz322的K3屏幕驱动插件'
 rm -rf package/lean/k3screenctrl
-git clone https://github.com/yangxu52/k3screenctrl_build.git package/lean/k3screenctrl/
+merge_package 6p https://github.com/MSquach/k3screenctrl  package/lean/k3screenctrl/ k3screenctrl_build
 echo '========= K3屏幕驱动插件 加载完成！ ========='
 
 firmware='69027'
