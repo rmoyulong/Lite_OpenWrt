@@ -17,7 +17,6 @@ source $GITHUB_WORKSPACE/Scripts/functions.sh
 rm -rf feeds/packages/phicomm-k3screenctrl
 rm -rf feeds/packages/utils/phicomm-k3screenctrl
 rm -rf feeds/luci/applications/luci-app-k3screenctrl
-rm -rf package/firmware/brcmfmac4366c0-firmware-k3
 
 echo '添加yangxu52的K3屏幕插件'
 rm -rf package/lean/luci-app-k3screenctrl
@@ -30,9 +29,10 @@ git clone https://github.com/yangxu52/k3screenctrl_build.git package/lean/k3scre
 echo '========= K3屏幕驱动插件 加载完成！ ========='
 
 echo '替换无线驱动'
-mkdir -p package/firmware/brcmfmac4366c0-firmware-k3/files
+#mkdir -p package/firmware/brcmfmac4366c0-firmware-k3/files
+rm -rf package/firmware/brcmfmac4366c0-firmware-k3/files/brcmfmac4366c-pcie.bin
 wget -nv https://github.com/coolsnowwolf/lede/raw/refs/heads/master/package/lean/k3-firmware/files/brcmfmac4366c-pcie.bin -O package/firmware/brcmfmac4366c0-firmware-k3/files/brcmfmac4366c-pcie.bin
-wget -nv https://github.com/coolsnowwolf/lede/raw/refs/heads/master/package/lean/k3-firmware/Makefile -O package/firmware/brcmfmac4366c0-firmware-k3/Makefile
+#wget -nv https://github.com/coolsnowwolf/lede/raw/refs/heads/master/package/lean/k3-firmware/Makefile -O package/firmware/brcmfmac4366c0-firmware-k3/Makefile
 
 echo '========= 替换无线驱动替换完成！ ========='
 ###########################K3专用结束###############################
