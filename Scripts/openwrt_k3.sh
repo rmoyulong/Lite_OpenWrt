@@ -1,0 +1,42 @@
+#!/bin/bash
+
+#rm -rf package/libs/mbedtls
+#rm -rf package/libs/ustream-ssl
+#rm -rf package/libs/uclient
+
+#sudo curl -L -o rmoyulong.tar.gz https://github.com/rmoyulong/AX6-Actions_Lede/releases/download/union_package/immortalwrt.tar.gz
+#tar zxvfp rmoyulong.tar.gz
+
+#公用函数
+source $GITHUB_WORKSPACE/Scripts/functions.sh
+
+./scripts/feeds update -a
+./scripts/feeds install -a
+
+###########################K3专用开始###############################
+git clone https://github.com/MSquach/k3screenctrl.git package/k3screenctrl
+###########################K3专用结束###############################
+
+rm -rf feeds/luci/applications/luci-app-homeproxy
+merge_package main https://github.com/VIKINGYFY/packages package luci-app-homeproxy
+
+rm -rf feeds/luci/applications/luci-app-ssr-plus
+git clone https://github.com/stupidloud/helloworld package/helloworld
+
+rm -rf feeds/packages/net/hysteria/*
+rm -rf feeds/packages/net/xray-core/*
+rm -rf feeds/packages/net/v2ray-core/*
+cp -rf package/helloworld/hysteria/* feeds/packages/net/hysteria
+cp -rf package/helloworld/xray-core/* feeds/packages/net/xray-core
+cp -rf package/helloworld/v2ray-core/* feeds/packages/net/v2ray-core
+
+rm -rf feeds/packages/net/v2ray-geodata
+rm -rf package/helloworld/v2ray-geodata
+git clone https://github.com/sbwml/v2ray-geodata package/v2ray-geodata
+
+rm -rf feeds/packages/net/sing-box
+merge_package main https://github.com/VIKINGYFY/packages  feeds/packages/net sing-box
+
+cd package
+$GITHUB_WORKSPACE/Scripts/Packages.sh
+$GITHUB_WORKSPACE/Scripts/Handles.sh

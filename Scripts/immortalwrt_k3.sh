@@ -13,15 +13,6 @@ source $GITHUB_WORKSPACE/Scripts/functions.sh
 ./scripts/feeds update -a
 ./scripts/feeds install -a
 
-###########################K3专用开始###############################
-rm -rf feeds/packages/utils/phicomm-k3screenctrl
-rm -rf feeds/luci/applications/luci-app-k3screenctrl
-#git clone https://github.com/MSquach/k3screenctrl.git package/k3screenctrl
-#git clone https://github.com/yangxu52/k3screenctrl_build.git package/lean/k3screenctrl
-git clone https://github.com/yangxu52/luci-app-k3screenctrl.git package/lean/luci-app-k3screenctrl
-merge_package master https://github.com/immortalwrt/packages package utils/phicomm-k3screenctrl
-###########################K3专用结束###############################
-
 rm -rf feeds/luci/applications/luci-app-homeproxy
 merge_package main https://github.com/VIKINGYFY/packages package luci-app-homeproxy
 
