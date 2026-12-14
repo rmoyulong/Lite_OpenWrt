@@ -19,7 +19,7 @@ rm -rf feeds/luci/applications/luci-app-k3screenctrl
 #git clone https://github.com/MSquach/k3screenctrl.git package/k3screenctrl
 #git clone https://github.com/yangxu52/k3screenctrl_build.git package/lean/k3screenctrl
 git clone https://github.com/yangxu52/luci-app-k3screenctrl.git package/lean/luci-app-k3screenctrl
-merge_package master https://github.com/immortalwrt/packages package/lean/k3screenctrl utils/phicomm-k3screenctrl
+merge_package master https://github.com/immortalwrt/packages package/lean utils/phicomm-k3screenctrl
 ###########################K3专用结束###############################
 
 rm -rf feeds/luci/applications/luci-app-homeproxy
