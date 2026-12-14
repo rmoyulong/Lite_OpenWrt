@@ -26,7 +26,7 @@ echo '========= K3屏幕插件 加载完成！ ========='
 
 echo '替换lwz322的K3屏幕驱动插件'
 rm -rf package/lean/k3screenctrl
-git clone https://github.com/yangxu52/k3screenctrl_build.git package/lean/k3screenctrl/
+git clone https://github.com/yangxu52/k3screenctrl_build.git package/lean/k3screenctrl
 echo '========= K3屏幕驱动插件 加载完成！ ========='
 
 echo '替换无线驱动'
