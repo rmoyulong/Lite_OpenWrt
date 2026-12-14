@@ -31,6 +31,8 @@ echo '========= K3屏幕驱动插件 加载完成！ ========='
 
 echo '替换无线驱动'
 wget -nv https://github.com/coolsnowwolf/lede/raw/refs/heads/master/package/lean/k3-firmware/files/brcmfmac4366c-pcie.bin -O package/lean/k3-brcmfmac4366c-firmware/files/lib/firmware/brcm/brcmfmac4366c-pcie.bin
+
+wget -nv https://github.com/coolsnowwolf/lede/raw/refs/heads/master/package/lean/k3-firmware/files/brcmfmac4366c-pcie.bin -O package/firmware/brcmfmac4366c0-firmware-k3/brcmfmac4366c-pcie.bin
 echo '========= 替换无线驱动替换完成！ ========='
 ###########################K3专用结束###############################
 
