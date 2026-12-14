@@ -17,6 +17,7 @@ source $GITHUB_WORKSPACE/Scripts/functions.sh
 rm -rf feeds/packages/phicomm-k3screenctrl
 rm -rf feeds/packages/utils/phicomm-k3screenctrl
 rm -rf feeds/luci/applications/luci-app-k3screenctrl
+rm -rf package/firmware/brcmfmac4366c0-firmware-k3
 
 echo '添加lwz322的K3屏幕插件'
 rm -rf package/lean/luci-app-k3screenctrl
