@@ -17,7 +17,20 @@ source $GITHUB_WORKSPACE/Scripts/functions.sh
 rm -rf feeds/packages/phicomm-k3screenctrl
 rm -rf feeds/packages/utils/phicomm-k3screenctrl
 rm -rf feeds/luci/applications/luci-app-k3screenctrl
-git clone https://github.com/MSquach/k3screenctrl.git package/k3screenctrl
+
+echo '添加lwz322的K3屏幕插件'
+rm -rf package/lean/luci-app-k3screenctrl
+git clone https://github.com/yangxu52/luci-app-k3screenctrl.git package/lean/luci-app-k3screenctrl
+echo '========= K3屏幕插件 加载完成！ ========='
+
+echo '替换lwz322的K3屏幕驱动插件'
+rm -rf package/lean/k3screenctrl
+git clone https://github.com/yangxu52/k3screenctrl_build.git package/lean/k3screenctrl/
+echo '========= K3屏幕驱动插件 加载完成！ ========='
+
+echo '替换无线驱动'
+wget -nv https://github.com/coolsnowwolf/lede/raw/refs/heads/master/package/lean/k3-firmware/files/brcmfmac4366c-pcie.bin -O package/lean/k3-brcmfmac4366c-firmware/files/lib/firmware/brcm/brcmfmac4366c-pcie.bin
+echo '========= 替换无线驱动替换完成！ ========='
 ###########################K3专用结束###############################
 
 rm -rf feeds/luci/applications/luci-app-homeproxy
