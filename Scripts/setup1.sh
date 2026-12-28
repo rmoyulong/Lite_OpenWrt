@@ -13,6 +13,8 @@ git clone https://github.com/ophub/luci-app-amlogic package/luci-app-amlogic
 
 rm -rf feeds/luci/applications/luci-app-ssr-plus
 git clone https://github.com/stupidloud/helloworld package/helloworld
+rm -rf package/helloworld/dns2socks-rust
+rm -rf feeds/packages/net/shadowsocks-rust
 
 rm -rf feeds/packages/net/hysteria/*
 rm -rf feeds/packages/net/xray-core/*
